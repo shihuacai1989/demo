@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: spring-ai-alibaba-demo
+
+  ai:
+    dubbo:
+      base-url: ${DASHSCOPE_API_KEY:your-api-key}@dashscope.cn-shanghai.aliyuncs.com:443
+
+  # Amap API Configuration (高德地图)
+  amap:
+    api-key: ${AMAP_API_KEY:your-amap-api-key}
+    base-url: https://restapi.amap.com/v3
+
+server:
+  port: 8080
